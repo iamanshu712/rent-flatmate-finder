@@ -1,0 +1,46 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../HTML UDEMY"
+		},
+		{
+			"path": "../../2.3+Void+Elements/2.3 Void Elements"
+		},
+		{
+			"path": "../../2.4+Movie+Ranking+Project/2.4 Movie Ranking Project"
+		},
+		{
+			"path": "../../3.0+List+Elements/3.0 List Elements"
+		},
+		{
+			"path": "../../3.1+Nesting+and+Indentation/3.1 Nesting and Indentation"
+		},
+		{
+			"path": "../../3.2+Anchor+Elements/3.2 Anchor Elements"
+		},
+		{
+			"path": "../../3.3+Image+Elements/3.3 Image Elements"
+		},
+		{
+			"path": "../../3.4+Birthday+Invite+Project/3.4 Birthday Invite Project"
+		},
+		{
+			"path": "../../4.0+File+Paths/4.0 File Paths"
+		},
+		{
+			"path": "../../4.1+Webpages"
+		},
+		{
+			"path": "../../4.3+HTML+Portfolio+Project"
+		},
+		{
+			"path": "../../6.0+CSS+Colors/6.0 CSS Colors"
+		},
+		{
+			"path": "../../6.1+Font+Properties"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "HTML UDEMY"
+	}
+}
